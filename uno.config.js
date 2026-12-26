@@ -28,7 +28,7 @@ export default defineConfig({
 			sm: '480px',
 		},
 		font: {
-			heading: '"Roboto Condensed"',
+			heading: 'var(--font-roboto-condensed)',
 		},
 	},
 	transformers: [
@@ -45,7 +45,7 @@ export default defineConfig({
 				:root {
 				  color: ${theme.colors?.base};
 				  cursor: default;
-				  font-family: "Roboto Slab", sans-serif;
+				  font-family: var(--font-roboto-slab);
 				  font-size: 16px;
 				  font-weight: 300;
 				  height: 100%;
