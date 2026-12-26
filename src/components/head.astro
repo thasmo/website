@@ -1,4 +1,6 @@
 ---
+import { Font } from 'astro:assets';
+
 const { title, description } = Astro.props;
 ---
 <head>
@@ -11,6 +13,9 @@ const { title, description } = Astro.props;
 	<meta name="viewport" content="width=device-width, initial-scale=1" />
 	<meta name="description" content={description} />
 	<meta property="og:image" content="https://avatar.thasmo.com/" />
+
+	<Font cssVariable="--font-roboto-condensed" />
+	<Font cssVariable="--font-roboto-slab" />
 
 	<slot />
 </head>
