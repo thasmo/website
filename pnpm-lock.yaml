@@ -194,6 +194,12 @@ importers:
       '@astrojs/sitemap':
         specifier: ^3.2.1
         version: 3.7.8
+      '@fontsource/roboto-condensed':
+        specifier: ^6.0.0
+        version: 6.0.0
+      '@fontsource/roboto-slab':
+        specifier: ^6.0.0
+        version: 6.0.0
       astro:
         specifier: ^7.0.0
         version: 7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.74.0)(@volar/typescript@2.4.31(typescript@6.0.3))(aws4fetch@1.0.20)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(typescript@6.0.3)(yaml@2.9.1)
@@ -225,9 +231,6 @@ importers:
       '@unocss/astro':
         specifier: ^66.6.6
         version: 66.15.0(@voidzero-dev/vite-plus-core@8.4.5000(@types/node@26.6.12)(@volar/typescript@2.4.31(typescript@6.0.3))(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(typescript@6.0.3)(yaml@2.9.1))(astro@7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.74.0)(@volar/typescript@2.4.31(typescript@6.0.3))(aws4fetch@1.0.20)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(typescript@6.0.3)(yaml@2.9.1))(cac@7.1.1)(srvx@1.0.8)
-      '@unocss/preset-web-fonts':
-        specifier: ^66.3.3
-        version: 66.15.0
       concurrently:
         specifier: ^10.0.0
         version: 10.1.0
@@ -1879,6 +1882,12 @@ packages:
   '@eslint/plugin-kit@0.7.3':
     resolution: {integrity: sha512-IkO+/KEUvwbVpiURZg+P7zF74z5Jxe0UgJxVni+RtoHQ6IZieXaO02kmadomap/q+l6bc/jdPGGqTjhuZnuz1Q==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
+
+  '@fontsource/roboto-condensed@6.0.0':
+    resolution: {integrity: sha512-VHfjjY5chmg6iZGJUO/1L85ogomduhVcYkgIla8S7N8k1HWj/b4ctSBHKxsaYuZ6q0CsBJ+F42cUeslzW72zMQ==}
+
+  '@fontsource/roboto-slab@6.0.0':
+    resolution: {integrity: sha512-ZcB0GT1AQbeJY4Qow2ERPm5qQCLIoCfUK66BkB0ryo/OP2xI3IqqOh3WQo3ZwHiRg9fMU25bDXfGfuFmer6AZg==}
 
   '@hono/bun@1.0.3':
     resolution: {integrity: sha512-1wbXG+EUJw7q96U/KOLudYF3Qd8FAvmteh/p7oFofEYcpuOD7Y3B0l6alafU4+58ubtEldIW+gMDNGBIQ+VEQQ==}
@@ -8542,6 +8551,10 @@ snapshots:
     dependencies:
       '@eslint/core': 1.2.1
       levn: 0.4.1
+
+  '@fontsource/roboto-condensed@6.0.0': {}
+
+  '@fontsource/roboto-slab@6.0.0': {}
 
   '@hono/bun@1.0.3(hono@4.13.27)':
     dependencies:

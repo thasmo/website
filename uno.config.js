@@ -1,6 +1,4 @@
 import presetBasic from '@somehow-digital/unocss-preset';
-import presetFonts from '@unocss/preset-web-fonts';
-import { createLocalFontProcessor } from '@unocss/preset-web-fonts/local';
 import {
 	defineConfig,
 	transformerDirectives,
@@ -10,24 +8,6 @@ import {
 export default defineConfig({
 	presets: [
 		presetBasic(),
-		presetFonts({
-			fonts: {
-				base: {
-					name: 'Roboto Slab',
-					weights: ['300', '400'],
-				},
-				heading: {
-					name: 'Roboto Condensed',
-					weights: ['300', '400'],
-				},
-			},
-			processors: createLocalFontProcessor({
-				cacheDir: 'node_modules/.cache/unocss/fonts/',
-				fontAssetsDir: 'public/assets/fonts/',
-				fontServeBaseUrl: '/assets/fonts/',
-			}),
-			provider: 'google',
-		}),
 	],
 	shortcuts: [
 		{
@@ -46,6 +26,9 @@ export default defineConfig({
 		},
 		breakpoints: {
 			sm: '480px',
+		},
+		font: {
+			heading: '"Roboto Condensed"',
 		},
 	},
 	transformers: [
