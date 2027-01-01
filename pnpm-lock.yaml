@@ -197,7 +197,7 @@ importers:
         version: 6.0.1
       '@fontsource/roboto-slab':
         specifier: ^6.0.0
-        version: 6.0.1
+        version: 6.0.2
       astro:
         specifier: ^7.0.0
         version: 7.5.5(@types/node@26.6.12)(@typescript-eslint/types@8.74.0)(@volar/typescript@2.4.31(typescript@6.0.3))(aws4fetch@1.0.20)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(typescript@6.0.3)(yaml@2.9.1)
@@ -1793,8 +1793,8 @@ packages:
   '@fontsource/roboto-condensed@6.0.1':
     resolution: {integrity: sha512-NeKozkOvzqgAb/qSa7Mgi+n/mIjidXUNJ13gm3ddVZCV4c7UwZrHAFOl726AJp7hMiORgo/Az4NnoFp0wbh6Rw==}
 
-  '@fontsource/roboto-slab@6.0.1':
-    resolution: {integrity: sha512-uxmfW0H0hXwqjpNS6+bvz8dEGXv5onzvNkkMQ4k3TbMEJnO+xnlqk8UeC6XyxaqNeXjqoCaVPk5Q07SMaDrs+w==}
+  '@fontsource/roboto-slab@6.0.2':
+    resolution: {integrity: sha512-fn5j3vKM9g/GUB0nNp+dOg1rvofnhMLVSVYLw9FbNZ/iUlgek3MhtTjCF7/ATfsMnEvZJOEud8+1nkJxmHQw/g==}
 
   '@hono/bun@1.0.3':
     resolution: {integrity: sha512-1wbXG+EUJw7q96U/KOLudYF3Qd8FAvmteh/p7oFofEYcpuOD7Y3B0l6alafU4+58ubtEldIW+gMDNGBIQ+VEQQ==}
@@ -8148,7 +8148,7 @@ snapshots:
 
   '@fontsource/roboto-condensed@6.0.1': {}
 
-  '@fontsource/roboto-slab@6.0.1': {}
+  '@fontsource/roboto-slab@6.0.2': {}
 
   '@hono/bun@1.0.3(hono@4.13.27)':
     dependencies:
